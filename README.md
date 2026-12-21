@@ -1,28 +1,31 @@
-# R4 updates
+# R4
 
-[Download the latest R4 release](https://github.com/Sebastian255255/R4-Updates/releases/latest) for iPhone or Android.
+[Get R4 for iPhone and Android](https://github.com/Sebastian255255/R4-Updates/releases/latest)
 
-R4 is an art browser for sites you choose. The beta is free by invitation. New installations need owner approval. No payment is required.
+Discover art by artist, subject or style. Collect favorites in your library and save a selection to browse offline.
 
-## Choose your download
+**Free beta by invitation.** Anyone can download the files. The owner approves each new installation separately. There are no purchases or automatic renewals.
 
-- **iPhone** · Download the IPA and sign it with a trusted sideloading tool. Requires iOS 15 or later.
-- **Android** · Download the APK for a 64-bit ARM phone running Android 7 or later. Open the file and confirm the installation.
+## Install R4
 
-Each release includes an installation guide and SHA-256 checksums. Earlier versions may display a different name. Installer filenames stay consistent so existing copies can find updates.
+- **iPhone** · Download the IPA for iOS 15 or later. Sign it for your device with your trusted sideloading tool.
+- **Android** · Download the APK for a 64-bit ARM phone running Android 7 or later. Open the file and confirm installation.
 
-## Keep your library
+Each release includes **START-HERE.txt** with setup and transfer instructions and **SHA256SUMS.txt** for verifying the files.
 
-Leave the original app installed. Make an encrypted backup in **Settings → Account → Transfer data → Export** before changing signing tools or devices.
+Open R4 online and choose **Request owner access**. Tap **Register this device**, then **Copy ID**. Send the ID privately to the owner. After approval, tap **Check access**. Keep IDs, passwords and keys off GitHub.
 
-On iPhone, use the same signing team and exact bundle identifier as the copy that holds your library. Changing the identifier creates a separate installation, even if both icons say R4. If a second icon appears, keep the original app and check your library there.
+## Update without losing your library
 
-On Android, choose **Update**. If the installer asks you to uninstall R4 first, stop and check that you downloaded the official APK.
+Leave the original app installed. Open **Settings → Account → Transfer data → Export** to make an encrypted backup before changing signing tools or devices.
 
-## Access and support
+- **iPhone** · Keep the same signing account and app identifier. If a second icon appears, keep the original and check which copy has your library.
+- **Android** · Choose **Update**. If the installer asks you to uninstall R4 first, stop and check that you have the official APK.
 
-For a new installation, open R4 online and choose **Request owner access**. Register the device and send the ID privately to the owner. After approval, tap **Check access**. Never post IDs, keys or private links on GitHub.
+For a new installation, request access and use **Transfer data → Import**. Keep the old app and backup until you’ve checked your library in the new one.
 
-R4 starts with a ratings filter. Connected sites set their own rules and ratings, which can be inaccurate. See the included guide for site settings and privacy information.
+## Sites and support
 
-For help, privacy requests or content reports, email [support@xsierrax07.com](mailto:support@xsierrax07.com). Please leave out account details, media and backups.
+You choose which art sites to connect. Each site sets its own rules and supplies the labels used by R4’s filters. Labels can be inaccurate. Read the included guide before adding a site.
+
+For help, privacy requests or content reports, email [support@xsierrax07.com](mailto:support@xsierrax07.com). Send a short description. Leave out account details, private links, media and backups.
